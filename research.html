@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · CIMBL</title>
+<meta name="claude:search" content="Research page of a cardiovascular lab website. It walks through the modelling pipeline from scan to care, then each research theme with figures and a looping flow animation. Dark page header, white sections with crimson accents.">
+<meta name="description" content="Research at CIMBL: patient-specific coronary blood flow, quantitative cardiovascular imaging, flow instabilities, physics-informed machine learning, automated modelling pipelines and experimental biomechanics.">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="CIMBL: Cardiovascular Imaging, Modelling and Biomechanics Lab, home" width="934" height="469"></a>
+    <nav class="scroll" aria-label="Main"><a href="research.html" aria-current="page">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="lab-life.html">Lab life</a><a href="join.html">Join us</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="phead">
+  <div class="in">
+    <h1>Research</h1>
+    <p>At CIMBL, we develop engineering-based approaches to improve diagnosis and treatment of patients with cardiovascular diseases. We focus in three key areas:</p>
+    <ul class="areas">
+      <li><b>Computational Simulations</b>We are developing physics-based computational models to simulate blood flow inside patients' blood vessels and heart.</li>
+      <li><b>Advanced Medical Imaging</b>We are developing image analysis methods to extract anatomic and physiologic parameters from novel imaging modalities.</li>
+      <li><b>Biomechanics</b>We are conducting fundamental studies in tissue biomechanics to improve prosthetic valve designs.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2 class="sub3 nob">From scan to care</h2>
+    <ol class="steps pipe">
+      <li><b>Image</b><span>CT angiography, CT perfusion, 4D flow and vessel wall MRI</span></li>
+      <li><b>Segment</b><span>Deep-learning segmentation of the heart and arteries</span></li>
+      <li><b>Mesh</b><span>Robust tetrahedral meshes ready for simulation</span></li>
+      <li><b>Simulate</b><span>CFD, fluid–structure interaction and physics-informed neural networks</span></li>
+      <li><b>Validate</b><span>Invasive pressure, Doppler velocity, perfusion and 4D flow MRI</span></li>
+      <li><b>Inform care</b><span>Diagnosis, risk assessment and virtual treatment planning</span></li>
+    </ol>
+
+    <article class="theme" id="coronary">
+      <div class="txt">
+        <h2>Patient-specific coronary blood flow</h2>
+        <p>We build closed-loop models of coronary blood flow from CT angiography and validate them against intravascular Doppler velocity and pressure measurements. Combined with CT perfusion imaging and Bayesian uncertainty quantification, they estimate blood flow in each patient's arteries from a scan.</p>
+        <p>The same tools help explain why bypass grafts fail: low wall shear stress is associated with saphenous vein graft stenosis, work behind a US patent on predictors of graft failure. We also study plaque in myocardial bridges and anomalous coronary origins.</p>
+      </div>
+      <div class="figs">
+        <figure><img src="img/research/veingraft.jpg" alt="CT images of a vein graft at baseline and one year, with wall shear stress map and plaque" width="1091" height="762"><figcaption>Vein graft plaque in heart bypass patients</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="theme" id="imaging">
+      <div class="txt">
+        <h2>Quantitative cardiovascular imaging</h2>
+        <p>Dynamic CT myocardial perfusion imaging shows how well blood reaches the heart muscle. We turn it into per-vessel measurements: which coronary artery causes ischemia, how much myocardium is at risk, and how much blood flow improves after bypass surgery.</p>
+        <p>In the brain, we use vessel wall MRI to study wall enhancement in intracranial aneurysms, a possible marker of rupture risk, with radiologists at the University of Washington. With The Hospital for Sick Children, we develop 4D flow MRI methods for newborns and children.</p>
+      </div>
+      <div class="figs two">
+        <figure><img src="img/research/ctmpi.jpg" alt="Pipeline from CT perfusion images to coronary territories and perfusion deficit" width="1091" height="762" loading="lazy"><figcaption>Blood flow from dynamic CT myocardial perfusion imaging</figcaption></figure>
+        <figure><img src="img/research/vwmri.jpg" alt="Vessel wall MRI slice beside a CFD aneurysm model coloured by wall enhancement" width="1091" height="762" loading="lazy"><figcaption>Vessel wall MRI enhancement on an aneurysm</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="theme" id="flow">
+      <div class="txt">
+        <h2>Flow instabilities and turbulent-like flow</h2>
+        <p>Blood flow is usually laminar, but in aneurysms, narrowed arteries and surgically rebuilt aortas it can become unstable. With high-resolution CFD and direct numerical simulation, we show where these instabilities appear, how solver settings and blood rheology change predictions, and how they relate to disease.</p>
+        <p>Our work spans intracranial bifurcation aneurysms, the transition to turbulence in stenoses, and turbulent-like flow in the neo-aorta of children after the Norwood procedure.</p>
+      </div>
+      <div class="figs flow">
+        <figure class="vid"><video id="flowvid" src="media/aneurysm-flow.mp4" poster="media/aneurysm-flow.jpg" muted loop playsinline preload="none" aria-label="Animation of vortical flow structures in a middle cerebral artery aneurysm"></video><figcaption>Vortex structures (Q-criterion) in a middle cerebral artery aneurysm</figcaption></figure>
+        <figure><img src="img/research/aneurysm.jpg" alt="Grid of twelve brain aneurysm models coloured by fluctuating kinetic energy" width="1091" height="775" loading="lazy"><figcaption>Fluctuating kinetic energy in brain aneurysms</figcaption></figure>
+        <figure><img src="img/research/vortex.jpg" alt="Vortex shedding downstream of a stenosis at increasing Reynolds numbers" width="1087" height="760" loading="lazy"><figcaption>Transitional flow and vortex shedding in a stenotic pipe</figcaption></figure>
+      </div>
+    </article>
+
+    <h2 class="sub3">Also in the lab</h2>
+    <div class="trio">
+      <article id="pinn">
+        <h3>Physics-informed machine learning</h3>
+        <p>Physics-informed neural networks (PINNs) learn blood flow while obeying the Navier–Stokes equations. We test their accuracy under laminar and turbulent-like aortic flow, improve them with Fourier-based activation functions and methods that counter spectral bias, and use them to recover near-wall hemodynamics from 4D flow MRI. CardioPINNs is our inverse PINN platform for cardiovascular flow simulation.</p>
+      </article>
+      <article id="pipelines">
+        <h3>Automated modelling pipelines</h3>
+        <p>We use deep learning (nnU-Net) to segment coronary arteries and the aorta from CT angiography, and test which tetrahedral meshing algorithms stay robust on those segmentations, so that patient-specific models can be built automatically. <a href="https://www.omyis.com">Omyis</a>, founded by Prof. Khan, builds web-based meshing and cloud simulation tools for cardiovascular research.</p>
+      </article>
+      <article id="biomechanics">
+        <h3>Experimental biomechanics</h3>
+        <p>We compare 3D-printed materials and silicone elastomers with human aortic tissue to build realistic vascular phantoms, and we are developing a modular in vitro platform for testing heart valves. These fundamental studies in tissue biomechanics aim to improve prosthetic valve design.</p>
+      </article>
+    </div>
+    <div class="also">
+      <p>The papers behind this work, with CIMBL trainees marked, are on the publications page.</p>
+      <a class="go" href="publications.html">Publications</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band night foot">
+  <div class="in">
+    <div class="fgrid">
+      <div>
+        <a class="flogo" href="index.html"><img src="img/logo.png" alt="CIMBL home" width="934" height="469" loading="lazy"></a>
+        <p>Cardiovascular Imaging, Modelling and Biomechanics Lab<br>Toronto Metropolitan University</p>
+      </div>
+      <div>
+        <h2>Lab</h2>
+        <p>Eric Palin Hall, Room 426<br>87 Gerrard Street East<br>Toronto, Ontario M5B 2M2</p>
+      </div>
+      <div>
+        <h2>Office</h2>
+        <p>245 Church Street, Room 328<br>Toronto, Ontario M5B 1Z4</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="mailto:owaiskhan@torontomu.ca">owaiskhan@torontomu.ca</a><br><a href="tel:+14169795000,556096">(416) 979-5000 ext. 556096</a></p>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <p class="fl"><a href="https://scholar.google.com/citations?user=KAfm-70AAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/Owais-Khan/">TMU profile</a><a href="https://github.com/Owais-Khan">GitHub</a><a href="https://www.linkedin.com/in/mowaiskhan1/">LinkedIn</a><a href="https://twitter.com/OwaisKhanLab">X (Twitter)</a></p>
+      </div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> CIMBL, Toronto Metropolitan University</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

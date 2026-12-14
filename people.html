@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People · CIMBL</title>
+<meta name="claude:search" content="People page of a cardiovascular lab website. It introduces the lab director with a career timeline and honours, shows current members as photo cards, and lists alumni with where they are now, filterable by PhD, master's or bachelor's degree. Dark page header with a group photo, white sections with crimson accents.">
+<meta name="description" content="The CIMBL team: lab director Prof. Owais Khan, current graduate students and postdoctoral fellows, and alumni.">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="CIMBL: Cardiovascular Imaging, Modelling and Biomechanics Lab, home" width="934" height="469"></a>
+    <nav class="scroll" aria-label="Main"><a href="research.html">Research</a><a href="people.html" aria-current="page">People</a><a href="publications.html">Publications</a><a href="lab-life.html">Lab life</a><a href="join.html">Join us</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="phead pic">
+  <div class="in">
+    <div>
+      <h1>People</h1>
+      <p>CIMBL brings together engineers and scientists from biomedical, electrical, mechanical and computer engineering, from undergraduates to postdoctoral fellows.</p>
+    </div>
+    <figure><img src="img/gallery/2026-06-arman-phd.jpg" alt="Eight lab members standing together in a restaurant" width="1400" height="1050"><figcaption>Celebrating Arman's PhD, June 2026</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <article class="pi">
+      <img src="img/people/owais-khan.jpg" alt="Portrait of Prof. Owais Khan" width="560" height="560">
+      <div>
+        <h2>Owais Khan, PhD, P.Eng.</h2>
+        <p class="role">Lab director · Associate Professor, Electrical, Computer and Biomedical Engineering</p>
+        <p>Dr. Owais Khan became interested in cardiovascular biomechanics while taking a 4th year fluid mechanics course, and went on to do a masters and PhD in fluid mechanics of cardiovascular systems. He won a competitive scholarship to pursue a joint PhD program between the University of Toronto and Simula Research Lab (Norway) at the University of Oslo. In his Ph.D., Dr. Khan developed computational fluid dynamics methods to model blood flow in brain aneurysms. In the last year of his PhD, Dr. Khan won the MITACS Globalink Research Award that allowed him to intern at the University of Montpellier (France) to explore large-eddy simulation models for application in turbulent cardiovascular flows.</p>
+        <p>After graduating, Dr. Khan joined the Stanford University School of Medicine, funded by the NSERC Postdoctoral Fellowship, and prestigious American Heart Association Fellowship. While at Stanford, Dr. Khan developed computational and imaging analysis methods for coronary artery disease and heart bypass patients.</p>
+        <ol class="steps path" aria-label="Career">
+          <li><b>2011</b><span>BASc, University of Toronto</span></li>
+          <li><b>2013</b><span>MASc, University of Toronto</span></li>
+          <li><b>2017</b><span>PhD, University of Toronto and University of Oslo</span></li>
+          <li><b>2017–20</b><span>Postdoctoral fellow, Stanford University</span></li>
+          <li><b>2021</b><span>Assistant Professor, TMU</span></li>
+          <li><b>2026</b><span>Associate Professor with tenure, TMU</span></li>
+        </ol>
+        <h3>Honours</h3>
+        <ul class="hon">
+          <li>Banting Discovery Award, 2021</li>
+          <li>American Heart Association Postdoctoral Fellowship, 2020–21</li>
+          <li>NSERC Postdoctoral Fellowship, 2017–20</li>
+          <li>Baxter Young Investigator Award, 2019</li>
+          <li>Franco Montevecchi Young Investigator Award, Politecnico di Torino, 2018</li>
+        </ul>
+        <div class="links">
+          <a href="https://scholar.google.com/citations?user=KAfm-70AAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/Owais-Khan/">TMU profile</a>
+          <a href="https://www.linkedin.com/in/mowaiskhan1/">LinkedIn</a>
+          <a href="https://github.com/Owais-Khan">GitHub</a>
+          <a href="https://www.omyis.com">Omyis</a>
+        </div>
+      </div>
+    </article>
+
+    <h2 class="sub3">Current members</h2>
+    <div class="people" id="people"></div>
+
+    <div class="alhead">
+      <h2>Alumni</h2>
+      <div class="chips" id="alchips" role="group" aria-label="Filter alumni by degree"></div>
+    </div>
+    <div class="scroll">
+      <table class="stack" id="alumni">
+        <thead><tr><th>Name</th><th>Degree</th><th>Years</th><th>Now</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band night foot">
+  <div class="in">
+    <div class="fgrid">
+      <div>
+        <a class="flogo" href="index.html"><img src="img/logo.png" alt="CIMBL home" width="934" height="469" loading="lazy"></a>
+        <p>Cardiovascular Imaging, Modelling and Biomechanics Lab<br>Toronto Metropolitan University</p>
+      </div>
+      <div>
+        <h2>Lab</h2>
+        <p>Eric Palin Hall, Room 426<br>87 Gerrard Street East<br>Toronto, Ontario M5B 2M2</p>
+      </div>
+      <div>
+        <h2>Office</h2>
+        <p>245 Church Street, Room 328<br>Toronto, Ontario M5B 1Z4</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="mailto:owaiskhan@torontomu.ca">owaiskhan@torontomu.ca</a><br><a href="tel:+14169795000,556096">(416) 979-5000 ext. 556096</a></p>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <p class="fl"><a href="https://scholar.google.com/citations?user=KAfm-70AAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/Owais-Khan/">TMU profile</a><a href="https://github.com/Owais-Khan">GitHub</a><a href="https://www.linkedin.com/in/mowaiskhan1/">LinkedIn</a><a href="https://twitter.com/OwaisKhanLab">X (Twitter)</a></p>
+      </div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> CIMBL, Toronto Metropolitan University</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIMBL research lab</title>
+<meta name="claude:search" content="Home page of a university research lab website in cardiovascular imaging, modelling and biomechanics. Visitors get an overview of the research themes, the lab director, the latest news and lab photos, with links to separate pages for research, people, publications, lab life, joining and contact. Black hero with a rendered heart, crimson accents and clean white sections, like an academic lab homepage.">
+<meta name="description" content="CIMBL, the Cardiovascular Imaging, Modelling and Biomechanics Lab at Toronto Metropolitan University, combines computational simulations, advanced medical imaging and biomechanics to tackle challenging problems in cardiovascular medicine.">
+<meta property="og:title" content="CIMBL: Cardiovascular Imaging, Modelling and Biomechanics Lab">
+<meta property="og:description" content="Computational simulations, medical imaging and biomechanics for cardiovascular medicine at Toronto Metropolitan University.">
+<meta property="og:image" content="img/hero-heart.jpg">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="CIMBL: Cardiovascular Imaging, Modelling and Biomechanics Lab, home" width="934" height="469"></a>
+    <nav class="scroll" aria-label="Main"><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="lab-life.html">Lab life</a><a href="join.html">Join us</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="in grid">
+    <div class="copy">
+      <p class="kick">Toronto Metropolitan University · Electrical, Computer and Biomedical Engineering</p>
+      <h1>Cardiovascular Imaging, Modelling and Biomechanics Lab</h1>
+      <p class="lede">We combine computational simulations, advanced medical imaging and biomechanics to tackle challenging problems in cardiovascular medicine.</p>
+      <p class="sub">Working with clinicians, radiologists and basic scientists at leading hospitals, we turn patients' scans into blood-flow models that support diagnosis and treatment planning: a step toward personalized cardiovascular medicine.</p>
+      <div class="cta"><a class="btn red" href="research.html">Explore our research</a><a class="btn ghost" href="join.html">Join the lab</a></div>
+    </div>
+    <figure class="heart">
+      <img src="img/hero-heart.jpg" alt="Volume-rendered heart with coronary arteries from cardiac CT" width="687" height="704">
+      <figcaption>Heart and coronary arteries rendered from cardiac CT</figcaption>
+    </figure>
+  </div>
+  <dl class="in stats">
+    <div><dt>Peer-reviewed journal papers</dt><dd id="s-pubs">29</dd></div>
+    <div><dt>Research funding awarded</dt><dd>$1.26M</dd></div>
+    <div><dt>Trainees mentored since 2021</dt><dd id="s-hqp">14</dd></div>
+    <div><dt>US patent</dt><dd id="s-pat">1</dd></div>
+  </dl>
+</section>
+
+<section class="band">
+  <div class="in">
+    <header class="sh">
+      <h2>What we study</h2>
+      <p>Blood flow shapes the heart and blood vessels, and changes in it signal disease. We measure flow from medical images, simulate it with physics and machine learning, and validate it against clinical measurements.</p>
+    </header>
+    <div class="cards">
+      <article class="card">
+        <img src="img/research/veingraft.jpg" alt="" width="1091" height="762" loading="lazy">
+        <h3><a href="research.html#coronary">Patient-specific coronary blood flow</a></h3>
+        <p>Blood-flow models built from CT angiography, validated against invasive measurements and used to explain why bypass grafts fail.</p>
+      </article>
+      <article class="card">
+        <img src="img/research/ctmpi.jpg" alt="" width="1091" height="762" loading="lazy">
+        <h3><a href="research.html#imaging">Quantitative cardiovascular imaging</a></h3>
+        <p>Per-vessel blood flow from dynamic CT perfusion, vessel wall MRI of brain aneurysms, and 4D flow MRI for newborns and children.</p>
+      </article>
+      <article class="card">
+        <img src="img/research/aneurysm.jpg" alt="" width="1091" height="775" loading="lazy">
+        <h3><a href="research.html#flow">Flow instabilities and turbulent-like flow</a></h3>
+        <p>High-resolution simulations of unstable flow in brain aneurysms, narrowed arteries and surgically rebuilt aortas.</p>
+      </article>
+    </div>
+    <div class="also">
+      <p>Also: <a href="research.html#pinn">physics-informed machine learning</a>, <a href="research.html#pipelines">automated modelling pipelines</a> and <a href="research.html#biomechanics">experimental biomechanics</a>.</p>
+      <a class="go" href="research.html">All research</a>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="in duo">
+    <div class="lead">
+      <h2>The lab</h2>
+      <div class="me">
+        <img src="img/people/owais-khan.jpg" alt="Portrait of Prof. Owais Khan" width="560" height="560" loading="lazy">
+        <div>
+          <h3>Owais Khan, PhD, P.Eng.</h3>
+          <p class="role">Lab director · Associate Professor</p>
+        </div>
+      </div>
+      <p>Prof. Khan founded CIMBL in 2021 after a PhD at the University of Toronto and the University of Oslo and a postdoctoral fellowship at Stanford University. The lab brings together engineers and scientists from biomedical, electrical, mechanical and computer engineering, from undergraduates to postdoctoral fellows.</p>
+      <a class="go" href="people.html">Meet the team</a>
+    </div>
+    <div>
+      <h2>Latest news</h2>
+      <ol class="news" id="latest"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band night">
+  <div class="in">
+    <header class="sh">
+      <h2>Lab life</h2>
+      <p>Conferences, thesis defences and lab outings.</p>
+    </header>
+    <div class="strip" id="strip"></div>
+    <a class="go" href="lab-life.html">See all photos</a>
+  </div>
+</section>
+
+<section class="band slim">
+  <div class="in backers">
+    <h2 class="vh">Funding and partners</h2>
+    <div><h3>Funding</h3><p>NSERC, CIHR, the Canada Foundation for Innovation, Mitacs and the Banting Research Foundation.</p></div>
+    <div><h3>Industry partners</h3><p>Exact Imaging, Klick and Multiverse Computing.</p></div>
+    <div><h3>Collaborators</h3><p>Stanford University, The Hospital for Sick Children, the University of Washington, the University of Toronto and Politecnico di Torino.</p></div>
+  </div>
+</section>
+
+<section class="band crimson">
+  <div class="in sh">
+    <h2>Join CIMBL</h2>
+    <div>
+      <p>We look for students who enjoy fluid mechanics, imaging, programming or machine learning and want to apply them to cardiovascular disease.</p>
+      <div class="cta"><a class="btn white" href="join.html">How to apply</a><a class="btn ghost" href="contact.html">Contact us</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band night foot">
+  <div class="in">
+    <div class="fgrid">
+      <div>
+        <a class="flogo" href="index.html"><img src="img/logo.png" alt="CIMBL home" width="934" height="469" loading="lazy"></a>
+        <p>Cardiovascular Imaging, Modelling and Biomechanics Lab<br>Toronto Metropolitan University</p>
+      </div>
+      <div>
+        <h2>Lab</h2>
+        <p>Eric Palin Hall, Room 426<br>87 Gerrard Street East<br>Toronto, Ontario M5B 2M2</p>
+      </div>
+      <div>
+        <h2>Office</h2>
+        <p>245 Church Street, Room 328<br>Toronto, Ontario M5B 1Z4</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="mailto:owaiskhan@torontomu.ca">owaiskhan@torontomu.ca</a><br><a href="tel:+14169795000,556096">(416) 979-5000 ext. 556096</a></p>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <p class="fl"><a href="https://scholar.google.com/citations?user=KAfm-70AAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/Owais-Khan/">TMU profile</a><a href="https://github.com/Owais-Khan">GitHub</a><a href="https://www.linkedin.com/in/mowaiskhan1/">LinkedIn</a><a href="https://twitter.com/OwaisKhanLab">X (Twitter)</a></p>
+      </div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> CIMBL, Toronto Metropolitan University</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
