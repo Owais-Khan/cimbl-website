@@ -3,6 +3,7 @@
   Edit the lists below to update the site; index.html and site.js do not need to change.
 
   people:   current members. photo is optional (img/people/...); without one, initials are shown.
+            focus is kept for reference but not shown on the site.
   alumni:   past trainees, newest first.
   pubs:     k = 'j' journal article, 'r' under review, 'c' conference abstract, 'p' patent.
             Put * after a trainee's name (e.g. "S. Fahmy*") to underline it as a CIMBL trainee.
@@ -11,8 +12,9 @@
 */
 window.CIMBL = {
   people: [
-    { name: "Anahita Seresti", role: "Postdoctoral fellow", photo: "img/people/anahita-seresti.jpg",
-      focus: "Coronary and myocardial blood flow from CT angiography, dynamic CT perfusion imaging and CFD. PhD, TMU (2025)." },
+    // Hidden for now; delete the // marks on the next two lines to show her again.
+    // { name: "Anahita Seresti", role: "Postdoctoral fellow", photo: "img/people/anahita-seresti.jpg",
+    //   focus: "Coronary and myocardial blood flow from CT angiography, dynamic CT perfusion imaging and CFD. PhD, TMU (2025)." },
     { name: "Sarama Shehmir", role: "PhD student", focus: "Joined CIMBL in 2026." },
     { name: "Ali Nazir", role: "MASc student", focus: "A modular in vitro heart valve testing platform." },
     { name: "Sarah Buchwitz", role: "MASc student", photo: "img/people/sarah-buchwitz.jpg",

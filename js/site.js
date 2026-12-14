@@ -32,7 +32,7 @@
   // People
   const peopleEl = $("#people");
   if (peopleEl) peopleEl.innerHTML = people.map(p =>
-    `<article class="person">${pic(p, true)}<h3>${esc(p.name)}</h3><div class="r">${esc(p.role)}</div><p>${esc(p.focus)}</p></article>`
+    `<article class="person">${pic(p, true)}<h3>${esc(p.name)}</h3><div class="r">${esc(p.role)}</div></article>`
   ).join("");
   // Alumni, filterable by degree level. "MASc; BASc" counts as both master's and bachelor's.
   const alumniEl = $("#alumni tbody"), alchips = $("#alchips");
