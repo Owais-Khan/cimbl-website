@@ -37,10 +37,6 @@ window.CIMBL = {
   ],
 
   pubs: [
-    // ---- under review ----
-    { k: "r", y: 2026, a: "A. Aghaee*, CK. Macgowan, MO. Khan", t: "Physics-informed neural network-based reconstruction of near-wall hemodynamics from centerline velocity in aortic 4D flow MRI", v: "Computers in Biology and Medicine", d: "Submitted" },
-    { k: "r", y: 2026, a: "A. Chakravartti*, S. Fahmy*, M. Mossa-Basha, B. Tian, L. Eisenmenger, C. Hess, D. Saloner, C. Zhu, MO. Khan", t: "The effect of flow suppression techniques and image resolution on the quantitative measurement of wall enhancement in unruptured intracranial aneurysms", v: "American Journal of Neuroradiology", d: "Submitted" },
-    { k: "r", y: 2026, a: "F. Rastegar Jooybari, D. Singh Goolaub, MO. Khan, CK. Macgowan", t: "flowXCAT: a newborn and adult digital 4D flow phantom with respiratory motion", v: "Journal of Cardiovascular Magnetic Resonance Imaging", d: "Revision requested" },
 
     // ---- journal articles ----
     { k: "j", y: 2026, a: "S. Fahmy*, MO. Khan", t: "Meshing around: evaluating the robustness of tetrahedral meshing algorithms for deep-learning segmented coronary arteries", v: "Journal of Biomechanics", d: "113623" },

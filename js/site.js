@@ -66,7 +66,8 @@
   // Publications
   const publist = $("#publist");
   if (publist) {
-    const kinds = [["all", "All"], ["j", "Journal articles"], ["r", "Under review"], ["c", "Conference"], ["p", "Patents"]];
+    const kinds = [["all", "All"], ["j", "Journal articles"], ["r", "Under review"], ["c", "Conference"], ["p", "Patents"]]
+      .filter(([k]) => k === "all" || pubs.some(p => p.k === k)); // hide empty types
     const order = { j: 0, r: 1, c: 2, p: 3 };
     let kind = "all", q = "";
 
