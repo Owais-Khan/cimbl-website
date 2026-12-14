@@ -15,7 +15,8 @@ window.CIMBL = {
       focus: "Coronary and myocardial blood flow from CT angiography, dynamic CT perfusion imaging and CFD. PhD, TMU (2025)." },
     { name: "Sarama Shehmir", role: "PhD student", focus: "Joined CIMBL in 2026." },
     { name: "Ali Nazir", role: "MASc student", focus: "A modular in vitro heart valve testing platform." },
-    { name: "Sarah Buchwitz", role: "MASc student", focus: "Overcoming spectral bias in physics-informed neural networks for turbulent-like flows." },
+    { name: "Sarah Buchwitz", role: "MASc student", photo: "img/people/sarah-buchwitz.jpg",
+      focus: "Overcoming spectral bias in physics-informed neural networks for turbulent-like flows." },
     { name: "Ravneet Gill", role: "MEng student", focus: "Joined CIMBL in 2026." },
     { name: "Seraphim Fahmy", role: "BASc student, accelerated master's", photo: "img/people/seraphim-fahmy.jpg",
       focus: "Deep-learning segmentation and robust meshing of coronary arteries from CT angiography. Two-time NSERC USRA recipient." }
