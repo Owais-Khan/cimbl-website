@@ -105,7 +105,6 @@ window.CIMBL = {
 
   gallery: [
     { src: "img/gallery/2026-09-farewell.jpg", cap: "Farewell for Murad, September 2026" },
-    { src: "img/gallery/2026-06-arman-phd.jpg", cap: "Celebrating Arman's PhD, June 2026" },
     { src: "img/gallery/2026-06-arman-phd-lunch.jpg", cap: "Arman's PhD lunch, June 2026" },
     { src: "img/gallery/2025-07-ics-buffalo.jpg", cap: "Interdisciplinary Cerebrovascular Symposium, Buffalo, 2025" },
     { src: "img/gallery/2025-07-ics-buffalo-2.jpg", cap: "With colleagues at ICS 2025, Buffalo" },
